@@ -1,0 +1,12 @@
+{
+  "date": "2026-11-30",
+  "run_at": "2026-11-30T19:59:40.209109-03:00",
+  "dry_run": false,
+  "countries": {
+    "CONTEUDO": {
+      "status": "error",
+      "tema": "fabrica",
+      "error": "NotFoundError(\"Error code: 404 - {'type': 'error', 'error': {'type': 'not_found_error', 'message': 'model: claude-sonnet-4-5 was not found. It was retired on 2026-11-30. See https://platform.claude.com/docs/en/about-claude/model-deprecations'}, 'request_id': 'req_011ChZwdDsdh6roC9vdff97m'}\")"
+    }
+  }
+}
