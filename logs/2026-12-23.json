@@ -1,12 +1,12 @@
 {
   "date": "2026-12-23",
-  "run_at": "2026-12-23T13:56:17.931087-03:00",
+  "run_at": "2026-12-23T16:14:51.950748-03:00",
   "dry_run": false,
   "countries": {
     "CONTEUDO": {
       "status": "error",
       "tema": "torres",
-      "error": "BadRequestError(\"Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiK1X81NHUab1gr81MNM2'}\")"
+      "error": "BadRequestError(\"Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiKC61a144VuuwpGTximp'}\")"
     }
   }
 }
