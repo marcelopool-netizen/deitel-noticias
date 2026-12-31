@@ -1,12 +1,12 @@
 {
   "date": "2026-12-31",
-  "run_at": "2026-12-31T14:36:46.681202-03:00",
+  "run_at": "2026-12-31T17:06:03.254231-03:00",
   "dry_run": false,
   "countries": {
     "CONTEUDO": {
       "status": "error",
       "tema": "metalicos",
-      "error": "NotFoundError(\"Error code: 404 - {'type': 'error', 'error': {'type': 'not_found_error', 'message': 'model: claude-sonnet-4-5 was not found. It was retired on 2026-11-30. See https://platform.claude.com/docs/en/about-claude/model-deprecations'}, 'request_id': 'req_011CiaD5VLFMCoQeuqxtZpw9'}\")"
+      "error": "NotFoundError(\"Error code: 404 - {'type': 'error', 'error': {'type': 'not_found_error', 'message': 'model: claude-sonnet-4-5 was not found. It was retired on 2026-11-30. See https://platform.claude.com/docs/en/about-claude/model-deprecations'}, 'request_id': 'req_011CiaQTi95E6rGxDCBuVvkC'}\")"
     }
   }
 }
